@@ -1,6 +1,6 @@
 ﻿import { createContext, useEffect, useMemo, useState } from "react";
 
-export const CartContext = createContext(null);
+const CartContext = createContext(null);
 const STORAGE_KEY = "ecommerce_storefront_cart_v1";
 
 function loadInitialCart() {
@@ -84,3 +84,5 @@ export function CartProvider({ children }) {
 
   return <CartContext.Provider value={value}>{children}</CartContext.Provider>;
 }
+
+export default CartContext;
