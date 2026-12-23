@@ -1,5 +1,5 @@
-import { Link, NavLink } from "react-router-dom";
-import { useCart } from "../context/CartContext";
+﻿import { Link, NavLink } from "react-router-dom";
+import { useCart } from "../context/useCart";
 
 export default function Navbar() {
   const { totalCount } = useCart();

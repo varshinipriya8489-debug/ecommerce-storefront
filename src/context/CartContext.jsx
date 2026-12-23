@@ -1,6 +1,6 @@
-import { createContext, useContext, useEffect, useMemo, useState } from "react";
+﻿import { createContext, useEffect, useMemo, useState } from "react";
 
-const CartContext = createContext(null);
+export const CartContext = createContext(null);
 const STORAGE_KEY = "ecommerce_storefront_cart_v1";
 
 function loadInitialCart() {
@@ -20,7 +20,7 @@ export function CartProvider({ children }) {
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
     } catch {
-      // ignore storage quota errors
+      // Ignore storage quota errors
     }
   }, [items]);
 
@@ -83,10 +83,4 @@ export function CartProvider({ children }) {
   }, [items]);
 
   return <CartContext.Provider value={value}>{children}</CartContext.Provider>;
-}
-
-export function useCart() {
-  const ctx = useContext(CartContext);
-  if (!ctx) throw new Error("useCart must be used inside CartProvider");
-  return ctx;
 }

@@ -1,8 +1,8 @@
-import { useEffect, useState } from "react";
+﻿import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import Loader from "../components/Loader";
 import ErrorMessage from "../components/ErrorMessage";
-import { useCart } from "../context/CartContext";
+import { useCart } from "../context/useCart";
 
 export default function ProductDetailsPage() {
   const { id } = useParams();
@@ -21,7 +21,9 @@ export default function ProductDetailsPage() {
         const res = await fetch(`https://fakestoreapi.com/products/${id}`, {
           signal: controller.signal,
         });
-        if (!res.ok) throw new Error("Product not found.");
+        if (!res.ok) {
+          throw new Error("Product not found.");
+        }
         const data = await res.json();
         setProduct(data);
       } catch (err) {

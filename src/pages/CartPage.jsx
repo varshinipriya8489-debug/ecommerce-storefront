@@ -1,5 +1,6 @@
+﻿import { useState } from "react";
 import { Link } from "react-router-dom";
-import { useCart } from "../context/CartContext";
+import { useCart } from "../context/useCart";
 
 export default function CartPage() {
   const {
@@ -10,13 +11,18 @@ export default function CartPage() {
     removeFromCart,
     clearCart,
   } = useCart();
+  const [checkedOut, setCheckedOut] = useState(false);
 
   if (items.length === 0) {
     return (
       <main className="container page">
         <div className="status-box">
-          <h1>Your Cart is Empty</h1>
-          <p>Looks like you haven’t added any products yet.</p>
+          <h1>{checkedOut ? "Order Placed (Demo)" : "Your Cart is Empty"}</h1>
+          <p>
+            {checkedOut
+              ? "Thank you for testing the storefront checkout flow."
+              : "Looks like you haven’t added any products yet."}
+          </p>
           <Link to="/" className="btn btn-primary">
             Continue Shopping
           </Link>
@@ -84,7 +90,7 @@ export default function CartPage() {
             className="btn btn-primary full-width"
             onClick={() => {
               clearCart();
-              alert("Order placed (demo)!");
+              setCheckedOut(true);
             }}
           >
             Checkout

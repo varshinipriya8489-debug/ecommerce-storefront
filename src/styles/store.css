@@ -243,6 +243,11 @@ body {
   object-fit: contain;
 }
 
+.muted {
+  color: var(--muted);
+  margin: 0.25rem 0 0;
+}
+
 .qty-controls {
   display: flex;
   align-items: center;

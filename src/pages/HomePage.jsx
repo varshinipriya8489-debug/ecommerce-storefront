@@ -28,7 +28,7 @@ export default function HomePage() {
         const data = await res.json();
         setCategories(Array.isArray(data) ? data : []);
       } catch {
-        // ignore category fetch abort
+        // Ignore aborted or failed category fetch
       }
     }
 
@@ -48,7 +48,9 @@ export default function HomePage() {
             ? `${BASE_URL}/products`
             : `${BASE_URL}/products/category/${encodeURIComponent(selectedCategory)}`;
         const res = await fetch(url, { signal: controller.signal });
-        if (!res.ok) throw new Error("Failed to fetch products from server.");
+        if (!res.ok) {
+          throw new Error("Failed to fetch products from server.");
+        }
         const data = await res.json();
         setProducts(Array.isArray(data) ? data : []);
       } catch (err) {
