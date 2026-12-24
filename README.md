@@ -1,16 +1,65 @@
-# React + Vite
+# E-Commerce Storefront
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Overview
+E-Commerce Storefront is a responsive online shopping frontend application built using React. It fetches product data from the Fake Store API and allows users to browse products, search, filter, view product details, and manage their shopping cart.
 
-Currently, two official plugins are available:
+## Live Demo
+https://varshinipriya8489-debug.github.io/ecommerce-storefront/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- React Router DOM
+- Vite
+- Fake Store API
+- Git & GitHub
 
-## React Compiler
+## Features
+- Display products from Fake Store API.
+- Search products by name.
+- Filter products by category.
+- View individual product details.
+- Add products to shopping cart.
+- Increase and decrease product quantity.
+- Remove products from cart.
+- Display cart item count.
+- Responsive user interface.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Installation and Setup
 
-## Expanding the ESLint configuration
+1. Clone the repository:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+   `git clone https://github.com/varshinipriya8489-debug/ecommerce-storefront.git`
+
+2. Open the project folder:
+
+   `cd ecommerce-storefront`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+5. Open the local URL shown in the terminal.
+
+## Build for Production
+
+Run:
+
+`npm run build`
+
+The production files will be generated in the `dist` folder.
+
+## API Used
+Fake Store API: https://fakestoreapi.com/
+
+## Deployment
+Deployed using GitHub Pages.
+
+## Author
+Varshini Priya
