@@ -27,6 +27,21 @@ https://varshinipriya8489-debug.github.io/ecommerce-storefront/
 - Display cart item count.
 - Responsive user interface.
 
+
+## Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Search and Filter
+![Search and Filter](screenshots/search.png)
+
+### Product Details
+![Product Details](screenshots/product-details.png)
+
+### Shopping Cart
+![Shopping Cart](screenshots/cart.png)
+
 ## Installation and Setup
 
 1. Clone the repository:
